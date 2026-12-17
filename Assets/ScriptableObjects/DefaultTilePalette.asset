@@ -1,0 +1,262 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b284c09883f3e847903382ce9a7dbf5, type: 3}
+  m_Name: DefaultTilePalette
+  m_EditorClassIdentifier: Assembly-CSharp::NewWorld.Data.TilePalette
+  fallbackColor:
+    serializedVersion: 2
+    rgba: 4294902015
+  definitions:
+  - type: 0
+    displayName: Agua profunda
+    color:
+      serializedVersion: 2
+      rgba: 4287119384
+    icon: {fileID: 21300000, guid: 7da2babe46c4f1645b1c5b1875953a6c, type: 3}
+    isLiquid: 1
+  - type: 1
+    displayName: Agua poco profunda
+    color:
+      serializedVersion: 2
+      rgba: 4292120120
+    icon: {fileID: 21300000, guid: 574ffe9c93c70d848aa85f71d2f90188, type: 3}
+    isLiquid: 1
+  - type: 2
+    displayName: Arena
+    color:
+      serializedVersion: 2
+      rgba: 4287288042
+    icon: {fileID: 21300000, guid: 7f893c8bcc5cba842a9c050fb0b95316, type: 3}
+    isLiquid: 0
+  - type: 3
+    displayName: Tierra
+    color:
+      serializedVersion: 2
+      rgba: 4282937500
+    icon: {fileID: 21300000, guid: a99e61068a711e544b61ca7ae3fe4d53, type: 3}
+    isLiquid: 0
+  - type: 4
+    displayName: "Tierra f\xE9rtil"
+    color:
+      serializedVersion: 2
+      rgba: 4281619578
+    icon: {fileID: 21300000, guid: 08a9f026887493b4793b31414c356e35, type: 3}
+    isLiquid: 0
+  - type: 5
+    displayName: "Monta\xF1a"
+    color:
+      serializedVersion: 2
+      rgba: 4286346358
+    icon: {fileID: 21300000, guid: c1d7eab9b7773564784f6be72947cd0d, type: 3}
+    isLiquid: 0
+  - type: 6
+    displayName: "Alta monta\xF1a"
+    color:
+      serializedVersion: 2
+      rgba: 4294109922
+    icon: {fileID: 21300000, guid: 3c69afaefb17d93479d4a9920808b35b, type: 3}
+    isLiquid: 0
+  biomeDefinitions:
+  - type: 1
+    displayName: Bosque
+    lowlandColor:
+      serializedVersion: 2
+      rgba: 4283219056
+    highlandColor:
+      serializedVersion: 2
+      rgba: 4281891888
+    spreadProbability: 0.24
+    icon: {fileID: 21300000, guid: f775a1411efb1c647bcb18e8e187619c, type: 3}
+  - type: 2
+    displayName: Sabana
+    lowlandColor:
+      serializedVersion: 2
+      rgba: 4283218144
+    highlandColor:
+      serializedVersion: 2
+      rgba: 4281368248
+    spreadProbability: 0.26
+    icon: {fileID: 21300000, guid: e86e35ea4fb6adb49abd5067a7f9de5c, type: 3}
+  - type: 3
+    displayName: Jungla
+    lowlandColor:
+      serializedVersion: 2
+      rgba: 4285312556
+    highlandColor:
+      serializedVersion: 2
+      rgba: 4283068948
+    spreadProbability: 0.28
+    icon: {fileID: 21300000, guid: 3d583b287701e1a4b858724edde5343d, type: 3}
+  - type: 4
+    displayName: "Bosque m\xE1gico"
+    lowlandColor:
+      serializedVersion: 2
+      rgba: 4293159600
+    highlandColor:
+      serializedVersion: 2
+      rgba: 4289738866
+    spreadProbability: 0.21
+    icon: {fileID: 21300000, guid: af9e90d902b02ef4b835d097fee09af1, type: 3}
+  - type: 0
+    displayName: Quitar bioma
+    lowlandColor:
+      serializedVersion: 2
+      rgba: 4282937500
+    highlandColor:
+      serializedVersion: 2
+      rgba: 4281619578
+    spreadProbability: 0
+    icon: {fileID: 21300000, guid: 673ab37e3391dfc41bac455898ea9ee6, type: 3}
+  propDefinitions:
+  - type: 1
+    displayName: "\xC1rboles"
+    resourceKind: 1
+    resourceYield: 10
+    startsAsSeed: 1
+    growthProbability: 0.055
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4280703006
+    icon: {fileID: 21300000, guid: a3e0c19d76777e94ba706fcac81614dc, type: 3}
+  - type: 2
+    displayName: Arbustos
+    resourceKind: 2
+    resourceYield: 6
+    startsAsSeed: 1
+    growthProbability: 0.075
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4282265798
+    icon: {fileID: 21300000, guid: fbb0a9063923c094b8c3db38fe7f4628, type: 3}
+  - type: 3
+    displayName: Rocas
+    resourceKind: 3
+    resourceYield: 12
+    startsAsSeed: 0
+    growthProbability: 0
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4287925386
+    icon: {fileID: 21300000, guid: d4df1b73674eb434ebffb62ee3152d41, type: 3}
+  - type: 4
+    displayName: Rocas de cobre
+    resourceKind: 4
+    resourceYield: 10
+    startsAsSeed: 0
+    growthProbability: 0
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4281890518
+    icon: {fileID: 21300000, guid: 34e944ac4f2a2e8409d0b4af6d478c63, type: 3}
+  - type: 5
+    displayName: Rocas de hierro
+    resourceKind: 5
+    resourceYield: 10
+    startsAsSeed: 0
+    growthProbability: 0
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4291737252
+    icon: {fileID: 21300000, guid: a4519767f8fcdb546be6d9a837813718, type: 3}
+  - type: 0
+    displayName: Limpiar ecosistema
+    resourceKind: 0
+    resourceYield: 0
+    startsAsSeed: 0
+    growthProbability: 0
+    mapTintColor:
+      serializedVersion: 2
+      rgba: 4282937500
+    icon: {fileID: 21300000, guid: 2268ac6bb278229448db2659b53aaf2b, type: 3}
+  entityDefinitions:
+  - species: 1
+    displayName: Humano
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4288200940
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4292249154
+    icon: {fileID: 21300000, guid: d5b20d6569e64e841b33002bf465bbe9, type: 3}
+  - species: 2
+    displayName: Gallina
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4293719286
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4282009826
+    icon: {fileID: 21300000, guid: f79cbc204bf49be4ca4e3c250683dd96, type: 3}
+  - species: 3
+    displayName: Vaca
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4292929772
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4281219144
+    icon: {fileID: 21300000, guid: f20e9dced1e9b4840853c5822107764b, type: 3}
+  - species: 4
+    displayName: Lobo
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4288319114
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4284240462
+    icon: {fileID: 21300000, guid: 6ccd8373e3e83fa4e974b34cba2234d8, type: 3}
+  - species: 0
+    displayName: Quitar criaturas
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4282272478
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4281620092
+    icon: {fileID: 21300000, guid: 0c10c1442930de44585683939df479a6, type: 3}
+  powerDefinitions:
+  - power: 0
+    displayName: Lluvia
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4294488660
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4291195434
+    icon: {fileID: 21300000, guid: f1bbcee8d88a2494fbb8b0de1d010f2f, type: 3}
+  - power: 1
+    displayName: Lluvia de semillas
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4284276878
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4284272374
+    icon: {fileID: 21300000, guid: 374d8b3631413d84faf5f7adf99bdde4, type: 3}
+  - power: 2
+    displayName: Rayo
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4286641407
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4294959734
+    icon: {fileID: 21300000, guid: 9d6d074c7eb64ce4ab9144c8b1f697ca, type: 3}
+  - power: 3
+    displayName: Meteorito
+    primaryColor:
+      serializedVersion: 2
+      rgba: 4281632511
+    secondaryColor:
+      serializedVersion: 2
+      rgba: 4280430778
+    icon: {fileID: 21300000, guid: d4431791365f157459fa5c680557570e, type: 3}
