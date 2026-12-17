@@ -27,9 +27,3 @@
 | Ver Territorios y nombres | Botón `Territorios` o tecla `T` |
 | Inspeccionar aldea o persona | Botón `Inspeccionar` o tecla `I` |
 | Menú / Volver | `Escape` |
-
-## Cómo generar el ejecutable único para Windows
-
-1. Abre el proyecto en **Unity 6 (`6000.3.10f1`)**.
-2. En el menú superior de Unity haz clic en **`NewWorld > Build Windows Release (Single EXE)`**.
-3. Encontrarás el ejecutable único **`Builds/NewWorld.exe`** (con su icono pixel-art propio y sin necesidad de descomprimir nada) listo para subir a **GitHub Releases**.
